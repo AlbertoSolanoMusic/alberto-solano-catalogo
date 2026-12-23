@@ -37,7 +37,6 @@
     a { color: inherit; }
     .wrap { max-width: 1120px; margin: auto; padding: 0 24px; }
 
-    /* Barra superior discreta */
     .topbar {
       position: sticky;
       top: 0;
@@ -69,12 +68,8 @@
     }
     .nav-links a { text-decoration: none; transition: color 0.2s; }
     .nav-links a:hover { color: var(--ink); }
-    .nav-cta {
-      color: var(--gold) !important;
-      font-weight: 600;
-    }
+    .nav-cta { color: var(--gold) !important; font-weight: 600; }
 
-    /* Hero editorial */
     header {
       padding: 68px 0 60px;
       background: radial-gradient(ellipse at 82% 8%, rgba(214, 183, 121, 0.14), transparent 46%), linear-gradient(180deg, #15171c 0%, #0f1013 100%);
@@ -91,18 +86,8 @@
       letter-spacing: -0.02em;
       margin: 16px 0 20px;
     }
-    .lead {
-      max-width: 680px;
-      color: #d6d3cc;
-      font-size: 1.12rem;
-      margin: 0;
-    }
-    .actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 28px;
-    }
+    .lead { max-width: 680px; color: #d6d3cc; font-size: 1.12rem; margin: 0; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
     .btn {
       display: inline-flex;
       align-items: center;
@@ -151,11 +136,7 @@
       padding-top: 24px;
       border-top: 1px solid rgba(255, 255, 255, 0.07);
     }
-    .stat strong {
-      display: block;
-      color: var(--gold);
-      font: 500 1.85rem/1.1 Georgia, serif;
-    }
+    .stat strong { display: block; color: var(--gold); font: 500 1.85rem/1.1 Georgia, serif; }
     .stat span { color: var(--muted); font-size: 0.84rem; }
 
     section { padding: 52px 0; border-top: 1px solid var(--line); }
@@ -175,13 +156,7 @@
       border-radius: 0 6px 6px 0;
     }
 
-    /* Barra de búsqueda y filtros */
-    .toolbar {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin: 24px 0 14px;
-    }
+    .toolbar { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 14px; }
     input, select {
       background: var(--surface);
       color: var(--ink);
@@ -191,10 +166,7 @@
       font: inherit;
       font-size: 0.94rem;
     }
-    input:focus, select:focus {
-      outline: none;
-      border-color: var(--gold);
-    }
+    input:focus, select:focus { outline: none; border-color: var(--gold); }
     input { flex: 1 1 260px; }
     select { flex: 0 1 215px; }
     .filter-meta {
@@ -237,7 +209,6 @@
       font-weight: 600;
     }
 
-    /* Cuadrícula y fichas limpias */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
@@ -250,24 +221,11 @@
       padding: 22px;
       display: flex;
       flex-direction: column;
-      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+      transition: border-color 0.2s, background 0.2s;
     }
-    .song:hover {
-      border-color: var(--line-strong);
-      background: var(--surface-hover);
-    }
-    .song-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-    .num {
-      font-size: 0.72rem;
-      color: var(--gold);
-      letter-spacing: 0.14em;
-      font-weight: 700;
-    }
+    .song:hover { border-color: var(--line-strong); background: var(--surface-hover); }
+    .song-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .num { font-size: 0.72rem; color: var(--gold); letter-spacing: 0.14em; font-weight: 700; }
     .audio-badge {
       font-size: 0.68rem;
       color: #a9e5bc;
@@ -277,16 +235,8 @@
       border-radius: 99px;
       letter-spacing: 0.03em;
     }
-    .song h3 {
-      font: 500 1.32rem/1.28 Georgia, serif;
-      margin: 10px 0 9px;
-      color: var(--ink);
-    }
-    .song p {
-      font-size: 0.92rem;
-      color: #c7c4bc;
-      margin: 0 0 14px;
-    }
+    .song h3 { font: 500 1.32rem/1.28 Georgia, serif; margin: 10px 0 9px; color: var(--ink); }
+    .song p { font-size: 0.92rem; color: #c7c4bc; margin: 0 0 14px; }
     .hook {
       font-size: 0.84rem;
       font-style: italic;
@@ -296,7 +246,6 @@
       margin: 0 0 14px;
     }
 
-    /* Reproductor sonoro integrado (se muestra automáticamente cuando la obra tiene audioUrl) */
     .audio-box {
       margin: 0 0 14px;
       padding: 10px 12px;
@@ -304,24 +253,10 @@
       border: 1px solid #2c2f37;
       border-radius: 6px;
     }
-    .audio-label {
-      display: block;
-      font-size: 0.72rem;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-    .audio-box audio {
-      width: 100%;
-      height: 32px;
-      display: block;
-    }
+    .audio-label { display: block; font-size: 0.72rem; color: var(--muted); margin-bottom: 6px; }
+    .audio-box audio { width: 100%; height: 32px; display: block; }
 
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: auto;
-    }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
     .tag {
       border: 1px solid var(--line-strong);
       color: #dfc790;
@@ -329,12 +264,8 @@
       border-radius: 99px;
       font-size: 0.72rem;
     }
-    .tag.mood {
-      border-color: #353944;
-      color: #b8becb;
-    }
+    .tag.mood { border-color: #353944; color: #b8becb; }
 
-    /* Pie discreto de tarjeta: una sola acción limpia */
     .song-foot {
       display: flex;
       justify-content: space-between;
@@ -352,14 +283,9 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      transition: opacity 0.2s;
     }
     .ask-link:hover { opacity: 0.82; text-decoration: underline; }
-    .mail-mini {
-      text-decoration: none;
-      color: var(--muted);
-      font-size: 0.76rem;
-    }
+    .mail-mini { text-decoration: none; color: var(--muted); font-size: 0.76rem; }
     .mail-mini:hover { color: var(--ink); text-decoration: underline; }
 
     .empty-state {
@@ -372,7 +298,6 @@
       color: var(--muted);
     }
 
-    /* Contacto final */
     .contact {
       background: linear-gradient(135deg, #211e19, #17191e);
       border: 1px solid var(--line-strong);
@@ -417,4 +342,310 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.59 14.42a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.11-10.55-1.16a.75.75 0 1 1-.33-1.46c4.58-1.05 8.51-.6 11.66 1.34.35.22.46.68.25 1.03Zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.99-8.15-2.57-11.97-1.41a.94.94 0 1 1-.55-1.8c4.36-1.32 9.78-.68 13.5 1.61.44.27.58.85.31 1.29Zm.13-3.4c-3.88-2.3-10.29-2.52-14-1.4a1.13 1.13 0 1 1-.65-2.17c4.26-1.29 11.34-1.04 15.81 1.61a1.13 1.13 0 0 1-1.16 1.96Z"/></svg>
           Escuchar en Spotify
         </a>
-        <a class
+        <a class="platform-link" href="https://youtube.com/@albertosolanomusic" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.55 3.56 12 3.56 12 3.56s-7.55 0-9.4.52A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.12c1.85.52 9.4.52 9.4.52s7.55 0 9.4-.52a3 3 0 0 0 2.1-2.12A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.55 15.6V8.4L15.8 12l-6.25 3.6Z"/></svg>
+          Canal de YouTube
+        </a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="total-stat">46</strong><span>composiciones en el catálogo</span></div>
+        <div class="stat"><strong>Original</strong><span>repertorio de autoría</span></div>
+        <div class="stat"><strong>Abierto</strong><span>a grabaciones, edición y coautoría</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="sobre">
+      <h2>Sobre el catálogo</h2>
+      <p class="intro">Una selección de historias, emociones y personajes convertidos en canciones. El repertorio recorre el amor, el desamor, la celebración, la identidad y la reflexión, con posibilidades de exploración en distintos estilos e interpretaciones.</p>
+      <div class="note">Este catálogo presenta fichas descriptivas para facilitar la búsqueda de repertorio. Las descripciones resumen la temática de cada letra; no confirman género, arreglo, tonalidad ni disponibilidad de una grabación maestra. Demos de referencia, letras completas y materiales de trabajo se comparten bajo solicitud directa.</div>
+    </section>
+
+    <section id="repertorio">
+      <h2>Repertorio</h2>
+      <p class="intro">Explora las composiciones por título, temática o atmósfera emocional y solicita la letra o demo de referencia de cualquier obra.</p>
+      <div class="toolbar">
+        <input id="q" type="search" placeholder="Buscar canción, historia o palabra clave…" aria-label="Buscar canción o tema">
+        <select id="cat" aria-label="Filtrar por temática">
+          <option value="">Todas las temáticas</option>
+        </select>
+        <select id="mood" aria-label="Filtrar por atmósfera">
+          <option value="">Todas las atmósferas</option>
+        </select>
+        <button id="demo-only" class="demo-filter-btn" type="button" aria-pressed="false">Solo con demo</button>
+      </div>
+      <div class="filter-meta">
+        <div id="count" aria-live="polite"></div>
+        <button id="reset-filters" class="reset-btn" type="button" hidden>Limpiar filtros</button>
+      </div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="contacto">
+      <div class="contact">
+        <div class="kicker">Contacto profesional</div>
+        <h2>¿Te interesa una composición?</h2>
+        <p class="intro">Para solicitar demos de referencia, letras completas, información de autoría o conversar sobre una posible grabación, puedes contactar a Alberto Solano a través de sus canales oficiales.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/523348439060?text=Hola%2C%20Alberto.%20Me%20interesa%20conocer%20m%C3%A1s%20sobre%20tu%20cat%C3%A1logo%20de%20composiciones." target="_blank" rel="noopener">Contactar por WhatsApp</a>
+          <a class="btn" href="mailto:albertosolanomusic@gmail.com?subject=Inter%C3%A9s%20en%20cat%C3%A1logo%20de%20composiciones">Enviar correo</a>
+          <a class="btn" href="https://youtube.com/@albertosolanomusic" target="_blank" rel="noopener">Canal de YouTube</a>
+          <a class="btn" href="https://open.spotify.com/intl-es/artist/6DlhzqwrWdUkMEguf6ADKD?si=ckEhQNCZQhOSkmB7L_ENCA" target="_blank" rel="noopener">Perfil de Spotify</a>
+        </div>
+        <p class="contact-detail">WhatsApp: <a href="https://wa.me/523348439060" target="_blank" rel="noopener">+52 33 4843 9060</a> · Correo: <a href="mailto:albertosolanomusic@gmail.com">albertosolanomusic@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Alberto Solano · Catálogo de composiciones. Todos los derechos reservados.</div>
+  </footer>
+
+  <script>
+    const WA_PHONE = '523348439060';
+    const EMAIL = 'albertosolanomusic@gmail.com';
+
+    const songs = [
+      {"title": "Has de ser mía", "category": "Amor y conquista", "mood": "Apasionado", "hook": "", "audioUrl": "", "description": "Declaración intensa de atracción y deseo hacia alguien que ha ocupado por completo los pensamientos de quien canta."},
+      {"title": "Se ve que no te ha ido mal", "category": "Desamor y arrepentimiento", "mood": "Nostálgico", "hook": "", "audioUrl": "", "description": "Reconocer los propios errores al perder a alguien y aceptar con dolor que esa persona ha seguido adelante."},
+      {"title": "¿Cómo?", "category": "Desamor y ruptura", "mood": "Firme", "hook": "", "audioUrl": "", "description": "Respuesta firme a quien pretende regresar después de una relación marcada por el desgaste y el sufrimiento."},
+      {"title": "Mi desvelo", "category": "Amor y conquista", "mood": "Apasionado", "hook": "", "audioUrl": "audios/mi-desvelo.mp3", "description": "Una pareja que permanece unida pese a las críticas y discusiones, celebrando un amor que les da seguridad."},
+      {"title": "Tus joyas", "category": "Desamor y ruptura", "mood": "Desahogo", "hook": "", "audioUrl": "", "description": "El contraste entre la riqueza material y el cariño sincero que se dejó atrás."},
+      {"title": "Amémonos", "category": "Amor y deseo", "mood": "Íntimo", "hook": "", "audioUrl": "", "description": "Invitación a vivir intensamente un encuentro amoroso, aun sabiendo que la despedida llegará al amanecer."},
+      {"title": "No soy tu esclavo", "category": "Desamor y carácter", "mood": "Firme", "hook": "", "audioUrl": "audios/no-soy-tu-esclavo.mp3", "description": "Decisión de romper una relación de control y discusiones para recuperar la independencia."},
+      {"title": "Un viaje al sol", "category": "Reflexión y esperanza", "mood": "Introspectivo", "hook": "", "audioUrl": "", "description": "Invitación a soltar cargas, aceptar los errores y encontrar calma, fe y renovación espiritual."},
+      {"title": "Quédate", "category": "Amor y compromiso", "mood": "Íntimo", "hook": "", "audioUrl": "", "description": "Promesa de amor duradero y deseo de construir una vida junto a la persona amada."},
+      {"title": "No soy un cualquiera", "category": "Identidad e historias", "mood": "Firme", "hook": "", "audioUrl": "audios/no-soy-un-cualquiera.mp3", "description": "Relato de esfuerzo, perseverancia y orgullo por lo conseguido después de atravesar dificultades."},
+      {"title": "Imborrable", "category": "Desamor y carácter", "mood": "Firme", "hook": "", "audioUrl": "", "description": "Una voz segura de haber dejado una huella profunda en alguien que intentó olvidar la relación."},
+      {"title": "Tienes razón", "category": "Desamor y dependencia", "mood": "Vulnerable", "hook": "", "audioUrl": "", "description": "Confesión de vulnerabilidad: saber que una relación hace daño y aun así no conseguir dejar de amar."},
+      {"title": "Quiero saber", "category": "Desamor y arrepentimiento", "mood": "Nostálgico", "hook": "", "audioUrl": "", "description": "Alguien se pregunta si alejarse fue lo correcto y desea saber si la persona que dejó atrás encontró felicidad."},
+      {"title": "No fuiste para tanto", "category": "Desamor y carácter", "mood": "Desahogo", "hook": "", "audioUrl": "", "description": "Despedida desafiante que busca recuperar el orgullo después del rechazo."},
+      {"title": "Mi despedida", "category": "Reflexión y familia", "mood": "Introspectivo", "hook": "", "audioUrl": "", "description": "Despedida desde la memoria de quien se ha ido, agradeciendo a sus seres queridos y pidiendo ser recordado con alegría."},
+      {"title": "¿Yo pa´qué voy a rogarle?", "category": "Desamor y superación", "mood": "Desahogo", "hook": "", "audioUrl": "", "description": "Ruptura afrontada con humor, orgullo y ganas de recuperar la vida propia."},
+      {"title": "Te voy a buscar", "category": "Amor y conquista", "mood": "Apasionado", "hook": "", "audioUrl": "", "description": "Declaración apasionada de búsqueda y entrega ante un amor difícil de alcanzar."},
+      {"title": "El migajero", "category": "Desamor y excesos", "mood": "Desahogo", "hook": "", "audioUrl": "", "description": "Alguien reconoce que se engaña a sí mismo y vuelve a buscar un amor que no le corresponde."},
+      {"title": "A lo merry crismas", "category": "Celebración y temporada", "mood": "Festivo", "hook": "", "audioUrl": "", "description": "Villancico festivo sobre posadas, familia, comida, reuniones y el ambiente de diciembre."},
+      {"title": "Mareas inciertas", "category": "Amor y deseo", "mood": "Apasionado", "hook": "", "audioUrl": "", "description": "Atracción peligrosa narrada con metáforas marinas: acercarse a alguien impredecible aun sabiendo que puede terminar en naufragio."},
+      {"title": "Triplico la apuesta", "category": "Amistad y reconocimiento", "mood": "Luminoso", "hook": "", "audioUrl": "", "description": "Mensaje de admiración y apoyo hacia una persona valiosa, con una promesa de amistad leal."},
+      {"title": "Nuestro tango", "category": "Amor y deseo", "mood": "Íntimo", "hook": "", "audioUrl": "", "description": "Juego de seducción secreto entre dos personas que se atraen y contienen la pasión cuando están cerca."},
+      {"title": "De haber sabido", "category": "Desamor y arrepentimiento", "mood": "Desahogo", "hook": "", "audioUrl": "", "description": "Con humor y autocrítica, alguien lamenta haberse entregado por completo a una relación dolorosa."},
+      {"title": "Agradezco", "category": "Desamor y madurez", "mood": "Introspectivo", "hook": "", "audioUrl": "", "description": "Despedida serena que reconoce lo aprendido y elige agradecer lo vivido antes de seguir adelante."},
+      {"title": "La meta", "category": "Identidad e historias", "mood": "Introspectivo", "hook": "", "audioUrl": "", "description": "Canción sobre trabajar para prosperar, ayudar a la familia y dar tranquilidad a los padres."},
+      {"title": "Qué bonito amor", "category": "Amor y compromiso", "mood": "Luminoso", "hook": "", "audioUrl": "", "description": "Celebración de la reciprocidad, la complicidad cotidiana y la felicidad de compartir la vida."},
+      {"title": "Ya me levanté", "category": "Celebración y superación", "mood": "Festivo", "hook": "", "audioUrl": "", "description": "Himno de fiesta y recuperación personal: dejar atrás las penas y volver a disfrutar la vida."},
+      {"title": "Ilusión", "category": "Amor imposible", "mood": "Vulnerable", "hook": "", "audioUrl": "", "description": "Relación clandestina que enfrenta el peso de la culpa, la distancia y sus consecuencias."},
+      {"title": "Cúrate con licor", "category": "Desamor y carácter", "mood": "Firme", "hook": "", "audioUrl": "", "description": "Ruptura definitiva en la que la voz principal pone límites y rechaza volver a una relación."},
+      {"title": "La rosa más linda", "category": "Amor y conquista", "mood": "Luminoso", "hook": "", "audioUrl": "audios/la-rosa-mas-linda.mp3", "description": "Serenata romántica que compara a la persona amada con una rosa que merece cuidado y compromiso."},
+      {"title": "Ya traté", "category": "Desamor y excesos", "mood": "Nostálgico", "hook": "", "audioUrl": "", "description": "La dificultad para olvidar: viajes y distracciones no consiguen borrar el recuerdo de una persona."},
+      {"title": "Amor a medias", "category": "Amor y conquista", "mood": "Apasionado", "hook": "", "audioUrl": "audios/amor-a-medias.mp3", "description": "Invitación a dejar una relación insatisfactoria y aceptar un amor completo y atento."},
+      {"title": "J.L.S.M.", "category": "Familia y raíces", "mood": "Introspectivo", "hook": "", "audioUrl": "", "description": "Composición de memoria y gratitud que evoca la tierra de origen, los hijos, los hermanos y el cariño familiar."},
+      {"title": "Duve", "category": "Amor y conquista", "mood": "Luminoso", "hook": "", "audioUrl": "", "description": "Declaración de enamoramiento espontáneo hacia alguien cuya sonrisa despierta ilusión."},
+      {"title": "Muero de frío", "category": "Desamor y arrepentimiento", "mood": "Vulnerable", "hook": "", "audioUrl": "", "description": "Súplica de reconciliación de alguien que reconoce cuánto necesita el cariño de quien perdió."},
+      {"title": "Mil Mensajes", "category": "Desamor y carácter", "mood": "Firme", "hook": "", "audioUrl": "", "description": "Historia de límites y rechazo ante una expareja que insiste en regresar."},
+      {"title": "Las mentiras más bonitas", "category": "Amor complicado", "mood": "Vulnerable", "hook": "", "audioUrl": "", "description": "Alguien reconoce que cae en una relación poco sincera, pero la atracción le impide alejarse."},
+      {"title": "Corrido de Ramiro", "category": "Relato e identidad", "mood": "Firme", "hook": "", "audioUrl": "", "description": "Corrido narrativo sobre una acusación, el honor, la prudencia y la importancia de conocer la verdad."},
+      {"title": "Bailando con mi almohada", "category": "Desamor y nostalgia", "mood": "Nostálgico", "hook": "", "audioUrl": "", "description": "Soledad nocturna y fantasía de bailar con alguien que sigue presente en los recuerdos."},
+      {"title": "YO LE DOY", "category": "Fiesta y deseo", "mood": "Festivo", "hook": "", "audioUrl": "", "description": "Historia de atracción física, encuentros intensos y complicidad nocturna, contada con lenguaje directo."},
+      {"title": "Qué ganas", "category": "Amor y vulnerabilidad", "mood": "Vulnerable", "hook": "", "audioUrl": "audios/que-ganas.mp3", "description": "Una voz quisiera protegerse de enamorarse, pero no puede evitar preguntarse qué provoca esa atracción."},
+      {"title": "Tu proceso", "category": "Amor y paciencia", "mood": "Íntimo", "hook": "", "audioUrl": "", "description": "Alguien quiere ofrecer un amor seguro, pero comprende que la otra persona necesita tiempo para sanar."},
+      {"title": "Siento que me hundo", "category": "Desamor y arrepentimiento", "mood": "Vulnerable", "hook": "", "audioUrl": "", "description": "Despedida dolorosa desde la perspectiva de quien reconoce sus errores y acepta que el amor terminó."},
+      {"title": "Corazón a la venta", "category": "Desamor y nostalgia", "mood": "Nostálgico", "hook": "", "audioUrl": "", "description": "La soledad y el recuerdo llevan a ofrecer simbólicamente un corazón que ya no encuentra sentido sin esa persona."},
+      {"title": "No voy a olvidarte", "category": "Desamor y rencor", "mood": "Desahogo", "hook": "", "audioUrl": "audios/no-voy-a-olvidarte.mp3", "description": "Ruptura en la que el amor se transforma en resentimiento y la voz principal prefiere recordar antes que perdonar."},
+      {"title": "Gitana", "category": "Desamor y misterio", "mood": "Nostálgico", "hook": "", "audioUrl": "audios/gitana.mp3", "description": "Una figura fugaz y casi fantasmal deja preguntas, ausencia y un hechizo emocional."}
+    ];
+
+    const grid = document.getElementById('grid');
+    const q = document.getElementById('q');
+    const cat = document.getElementById('cat');
+    const moodSelect = document.getElementById('mood');
+    const count = document.getElementById('count');
+    const resetBtn = document.getElementById('reset-filters');
+    const demoOnlyBtn = document.getElementById('demo-only');
+    let onlyDemos = false;
+
+    document.getElementById('total-stat').textContent = songs.length;
+
+    [...new Set(songs.map(s => s.category))].sort((a, b) => a.localeCompare(b, 'es')).forEach(c => {
+      const o = document.createElement('option');
+      o.value = c;
+      o.textContent = c;
+      cat.appendChild(o);
+    });
+
+    [...new Set(songs.map(s => s.mood).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')).forEach(m => {
+      const o = document.createElement('option');
+      o.value = m;
+      o.textContent = m;
+      moodSelect.appendChild(o);
+    });
+
+    function buildWhatsAppUrl(title, code) {
+      const msg = `Hola, Alberto. Me interesa solicitar la letra y/o demo de referencia de "${title}" (${code}) de tu catálogo de composiciones.`;
+      return `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function buildMailtoUrl(title, code) {
+      const subject = `Solicitud de letra/demo: ${title} (${code})`;
+      const body = `Hola, Alberto:\n\nMe interesa solicitar la letra completa y/o demo de referencia de "${title}" (${code}) de tu catálogo.\n\nSaludos.`;
+      return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    function pauseOtherAudios(currentAudio) {
+      document.querySelectorAll('audio').forEach(a => {
+        if (a !== currentAudio && !a.paused) {
+          a.pause();
+        }
+      });
+    }
+
+    function render() {
+      const term = q.value.trim().toLocaleLowerCase('es');
+      const category = cat.value;
+      const mood = moodSelect.value;
+
+      resetBtn.hidden = !(term || category || mood || onlyDemos);
+
+      const found = songs
+        .filter(s => {
+          const hasAudio = Boolean(s.audioUrl && s.audioUrl.trim());
+          const matchDemo = !onlyDemos || hasAudio;
+          const matchCat = !category || s.category === category;
+          const matchMood = !mood || s.mood === mood;
+          const searchable = `${s.title} ${s.category} ${s.mood || ''} ${s.hook || ''} ${s.description}`.toLocaleLowerCase('es');
+          const matchTerm = !term || searchable.includes(term);
+          return matchDemo && matchCat && matchMood && matchTerm;
+        })
+        .sort((a, b) => {
+          const aHas = a.audioUrl && a.audioUrl.trim() ? 1 : 0;
+          const bHas = b.audioUrl && b.audioUrl.trim() ? 1 : 0;
+          if (bHas !== aHas) return bHas - aHas;
+          return songs.indexOf(a) - songs.indexOf(b);
+        });
+
+      grid.innerHTML = '';
+
+      if (!found.length) {
+        const empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.textContent = 'No se encontraron composiciones con los filtros actuales. Prueba con otra palabra o limpia los filtros.';
+        grid.appendChild(empty);
+      } else {
+        found.forEach(s => {
+          const indexNum = String(songs.indexOf(s) + 1).padStart(2, '0');
+          const code = `AS-${indexNum}`;
+
+          const card = document.createElement('article');
+          card.className = 'song';
+
+          const head = document.createElement('div');
+          head.className = 'song-head';
+
+          const n = document.createElement('div');
+          n.className = 'num';
+          n.textContent = `COMPOSICIÓN ${indexNum}`;
+          head.appendChild(n);
+
+          if (s.audioUrl && s.audioUrl.trim()) {
+            const badge = document.createElement('span');
+            badge.className = 'audio-badge';
+            badge.textContent = 'Demo disponible';
+            head.appendChild(badge);
+          }
+
+          const h = document.createElement('h3');
+          h.textContent = s.title;
+
+          const p = document.createElement('p');
+          p.textContent = s.description;
+
+          card.append(head, h, p);
+
+          if (s.hook && s.hook.trim()) {
+            const hookEl = document.createElement('blockquote');
+            hookEl.className = 'hook';
+            hookEl.textContent = `“${s.hook.trim()}”`;
+            card.appendChild(hookEl);
+          }
+
+          if (s.audioUrl && s.audioUrl.trim()) {
+            const audioBox = document.createElement('div');
+            audioBox.className = 'audio-box';
+
+            const label = document.createElement('span');
+            label.className = 'audio-label';
+            label.textContent = 'Referencia sonora (propuesta autoral, arreglo adaptable)';
+
+            const audio = document.createElement('audio');
+            audio.controls = true;
+            audio.preload = 'none';
+            audio.src = s.audioUrl.trim();
+            audio.addEventListener('play', () => pauseOtherAudios(audio));
+
+            audioBox.append(label, audio);
+            card.appendChild(audioBox);
+          }
+
+          const tagsWrap = document.createElement('div');
+          tagsWrap.className = 'tags';
+
+          const catTag = document.createElement('span');
+          catTag.className = 'tag';
+          catTag.textContent = s.category;
+          tagsWrap.appendChild(catTag);
+
+          if (s.mood) {
+            const moodTag = document.createElement('span');
+            moodTag.className = 'tag mood';
+            moodTag.textContent = s.mood;
+            tagsWrap.appendChild(moodTag);
+          }
+
+          const foot = document.createElement('div');
+          foot.className = 'song-foot';
+
+          const waLink = document.createElement('a');
+          waLink.className = 'ask-link';
+          waLink.href = buildWhatsAppUrl(s.title, code);
+          waLink.target = '_blank';
+          waLink.rel = 'noopener';
+          waLink.textContent = 'Solicitar letra / demo →';
+
+          const mailLink = document.createElement('a');
+          mailLink.className = 'mail-mini';
+          mailLink.href = buildMailtoUrl(s.title, code);
+          mailLink.textContent = 'Correo';
+
+          foot.append(waLink, mailLink);
+          card.append(tagsWrap, foot);
+          grid.appendChild(card);
+        });
+      }
+
+      count.textContent = `${found.length} de ${songs.length} composiciones`;
+    }
+
+    q.addEventListener('input', render);
+    cat.addEventListener('change', render);
+    moodSelect.addEventListener('change', render);
+    demoOnlyBtn.addEventListener('click', () => {
+      onlyDemos = !onlyDemos;
+      demoOnlyBtn.classList.toggle('active', onlyDemos);
+      demoOnlyBtn.setAttribute('aria-pressed', String(onlyDemos));
+      render();
+    });
+    resetBtn.addEventListener('click', () => {
+      q.value = '';
+      cat.value = '';
+      moodSelect.value = '';
+      onlyDemos = false;
+      demoOnlyBtn.classList.remove('active');
+      demoOnlyBtn.setAttribute('aria-pressed', 'false');
+      render();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    render();
+  </script>
+</body>
+</html>
